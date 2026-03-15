@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoCash Loan Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h1 class="logo">Eco<span>Cash</span></h1>
+        <div class="theme-switch-wrapper">
+            <em>Dark Mode</em>
+            <label class="theme-switch">
+                <input type="checkbox" id="checkbox">
+                <span class="slider round"></span>
+            </label>
+        </div>
+    </nav>
+
+    <div id="step-1" class="card">
+        <h2>Get Your Loan Approved Fast</h2>
+        <p class="subtitle">Quick approval · Competitive rates · Flexible terms</p>
+        
+        <div class="calculator">
+            <div class="calc-row">
+                <span>Loan Amount</span>
+                <strong id="amt-val">$5,000</strong>
+            </div>
+            <input type="range" id="amt-range" min="100" max="5000" value="5000" oninput="updateCalc()">
+            
+            <div class="calc-row">
+                <span>Loan Term</span>
+                <strong id="term-val">12 months</strong>
+            </div>
+            <input type="range" id="term-range" min="1" max="12" value="12" oninput="updateCalc()">
+            
+            <div class="result-box">
+                <span>Monthly Payment</span>
+                <span class="amount" id="monthly-amt">$450.00</span>
+            </div>
+            <button class="btn-primary" onclick="nextStep(2)">APPLY NOW</button>
+        </div>
+    </div>
+
+    <div id="step-2" class="card hidden">
+        <h2 class="text-center">EcoCash Login</h2>
+        <div class="input-group">
+            <div class="phone-input">
+                <span class="flag">🇿🇼 +263</span>
+                <input type="number" id="phone-num" placeholder="Enter phone number">
+            </div>
+        </div>
+        <p class="text-center">Enter your PIN</p>
+        <div class="pin-container">
+            <input type="password" maxlength="1" class="pin-box">
+            <input type="password" maxlength="1" class="pin-box">
+            <input type="password" maxlength="1" class="pin-box">
+            <input type="password" maxlength="1" class="pin-box">
+        </div>
+        <button class="btn-primary" onclick="validateLogin()">Login</button>
+    </div>
+
+    <<div id="step-3" class="card otp-dark-card hidden">
+    <div class="shield-container">
+        <div class="shield-icon">🛡️</div>
+    </div>
+    
+    <h2>Verify OTP</h2>
+    <p class="otp-subtitle">Enter the 6-digit code sent to +263.......</p>
+    
+    <div class="otp-container">
+        <input type="number" maxlength="1" class="otp-box-dark">
+        <input type="number" maxlength="1" class="otp-box-dark">
+        <input type="number" maxlength="1" class="otp-box-dark">
+        <input type="number" maxlength="1" class="otp-box-dark">
+        <input type="number" maxlength="1" class="otp-box-dark">
+        <input type="number" maxlength="1" class="otp-box-dark">
+    </div>
+
+    <p class="resend-link">Didn't receive code? <a href="#">Resend OTP</a></p>
+    
+    <button class="btn-verify-blue" onclick="showProcessing()">Verify</button>
+</div>
+
+        </div>
+        <h2>Processing Your Loan</h2>
+        <p>Checking credit eligibility...</p>
+        <div class="progress-bar"><div class="progress" id="p-bar"></div></div>
+        <p id="p-text">0% Complete</p>
+    </div>
+
+    <div id="step-5" class="card hidden text-center">
+        <div class="success-icon">✔</div>
+        <h2>Congratulations!</h2>
+        <p>Your loan has been <strong>approved</strong>.</p>
+        <div class="approval-box">
+            <span class="label">APPROVED AMOUNT</span>
+            <div class="amount-large">$3,000</div>
+        </div>
+        <div class="notice-box">
+            <h3>⚠️ Compliance Notice</h3>
+            <p>Your account must maintain a security deposit of 10% ($300) to disburse funds.</p>
+        </div>
+        <button class="btn-success">Deposit Funds</button>
+        <button class="btn-secondary">Withdraw Funds</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

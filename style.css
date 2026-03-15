@@ -1,0 +1,161 @@
+:root {
+    --bg-color: #f1f5f9;
+    --card-bg: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --primary: #6366f1;
+    --border: #e2e8f0;
+    --notice-bg: #fffbeb;
+    --notice-text: #92400e;
+}
+
+[data-theme="dark"] {
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --notice-bg: #451a03;
+    --notice-text: #fbbf24;
+}
+
+body { font-family: sans-serif; background: var(--bg-color); color: var(--text-main); transition: 0.3s; margin: 0; padding: 20px; }
+.navbar { display: flex; justify-content: space-between; align-items: center; max-width: 400px; margin: 0 auto 20px; }
+.logo span { color: #dc2626; }
+
+.card { background: var(--card-bg); max-width: 350px; margin: auto; padding: 25px; border-radius: 20px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+.hidden { display: none; }
+.text-center { text-align: center; }
+
+/* Inputs */
+pin-label {
+            text-align: center;
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .pin-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .pin-box {
+            width: 60px;
+            height: 60px;
+            border: 2px solid #2196F3;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: 600;
+            outline: none;
+            transition: all 0.3s;
+            background: white;
+            color: #333;
+        }
+
+        .pin-box:focus {
+            border-color: #1976D2;
+            box-shadow: 0 0 5px rgba(33, 150, 243, 0.3);
+        }
+: center;
+}
+.otp-box { width: 20px; height: 30px; border-color: var(--primary) !important; font-size: 1.2rem; }
+
+/* Buttons */
+.btn-primary, .btn-success, .btn-secondary { width: 100%; padding: 14px; border: none; border-radius: 12px; font-weight: bold; cursor: pointer; margin-top: 10px; }
+.btn-primary { background: var(--primary); color: white; }
+.btn-success { background: #22c55e; color: white; }
+.btn-secondary { background: #6366f1; color: white; }
+
+/* Theme Toggle */
+.theme-switch-wrapper { display: flex; align-items: center; gap: 8px; font-size: 12px; }
+.theme-switch { position: relative; width: 40px; height: 20px; }
+.theme-switch input { display: none; }
+.slider { position: absolute; background: #ccc; top: 0; bottom: 0; left: 0; right: 0; border-radius: 20px; cursor: pointer; }
+.slider:before { content: ""; position: absolute; height: 14px; width: 14px; left: 3px; bottom: 3px; background: white; border-radius: 50%; transition: 0.3s; }
+input:checked + .slider { background: var(--primary); }
+input:checked + .slider:before { transform: translateX(20px); }
+
+/* Progress & Success */
+.progress-bar { background: var(--border); height: 10px; border-radius: 5px; overflow: hidden; margin: 15px 0; }
+.progress { background: var(--primary); width: 0%; height: 100%; transition: 0.2s; }
+.success-icon { background: #22c55e; color: white; width: 50px; height: 50px; line-height: 50px; border-radius: 50%; margin: 0 auto 15px; }
+.notice-box { background: var(--notice-bg); color: var(--notice-text); padding: 15px; border-radius: 10px; font-size: 13px; text-align: left; }
+/* Dark OTP Card Styling */
+.otp-dark-card {
+    background: #1e2530; /* Deep dark blue/gray */
+    color: #ffffff;
+    border: 1px solid #303742;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.shield-container {
+    margin-bottom: 20px;
+}
+
+.shield-icon {
+    font-size: 40px;
+    color: #e53e3e; /* Red shield color */
+    filter: drop-shadow(0 0 10px rgba(229, 62, 62, 0.3));
+}
+
+.otp-subtitle {
+    font-size: 14px;
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+/* The specific input boxes from the image */
+.otp-box-dark {
+    width: 45px;
+    height: 60px;
+    background: #333c4d; /* Lightened dark background */
+    border: 1.5px solid #4a5568;
+    border-radius: 12px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    transition: all 0.2s;
+}
+
+.otp-box-dark:focus {
+    outline: none;
+    border-color: #3182ce;
+    background: #3d475a;
+    box-shadow: 0 0 8px rgba(49, 130, 206, 0.5);
+}
+
+/* The Bright Blue Button */
+.btn-verify-blue {
+    width: 100%;
+    background: #2563eb; /* Royal Blue */
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: background 0.3s;
+}
+
+.btn-verify-blue:hover {
+    background: #1d4ed8;
+}
+
+.resend-link {
+    font-size: 13px;
+    color: #94a3b8;
+    margin-top: 20px;
+}
+
+.resend-link a {
+    color: #3182ce;
+    text-decoration: none;
+    font-weight: bold;
+}
